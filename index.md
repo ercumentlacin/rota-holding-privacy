@@ -1,12 +1,12 @@
 ---
-title: Rota Holding Privacy Policy
+title: Tır Tycoon Privacy Policy
 ---
 
-# Rota Holding Privacy Policy
+# Tır Tycoon Privacy Policy
 
-Last updated: 11 December 2026
+Last updated: 17 December 2026
 
-Rota Holding ("the game") is a free iPhone and iPad game by Ercüment Lacin ("we"), who is the data controller for the processing described here. This page says what data the game and the services it uses handle, why, on what legal basis, and what your rights are. [Türkçe sürüm aşağıdadır.](#rota-holding-gizlilik-politikası)
+Tır Tycoon ("the game") is a free iPhone game by Ercüment Lacin ("we"), who is the data controller for the processing described here. This page says what data the game and the services it uses handle, why, on what legal basis, and what your rights are. [Türkçe sürüm aşağıdadır.](#tır-tycoon-gizlilik-politikası)
 
 ## 1. What stays on your device
 Your progress, settings and copies of Apple's performance and diagnostic reports (kept for at most 14 days) are stored on your device. The game has no accounts and no servers of ours. Deleting the game removes this data.
@@ -50,11 +50,11 @@ Data controller: Ercüment Lacin. Questions and requests: open an issue at https
 
 ---
 
-# Rota Holding Gizlilik Politikası
+# Tır Tycoon Gizlilik Politikası
 
-Son güncelleme: 11 Aralık 2026
+Son güncelleme: 17 Aralık 2026
 
-Rota Holding ("oyun"), Ercüment Lacin ("biz") tarafından geliştirilen ücretsiz bir iPhone ve iPad oyunudur. Burada açıklanan işlemeler için veri sorumlusu Ercüment Lacin'dir. Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) m.10 uyarınca aydınlatma metni olarak, oyunun ve kullandığı hizmetlerin hangi verileri, hangi amaç ve hukuki sebeple işlediğini ve haklarınızı açıklar.
+Tır Tycoon ("oyun"), Ercüment Lacin ("biz") tarafından geliştirilen ücretsiz bir iPhone oyunudur. Burada açıklanan işlemeler için veri sorumlusu Ercüment Lacin'dir. Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) m.10 uyarınca aydınlatma metni olarak, oyunun ve kullandığı hizmetlerin hangi verileri, hangi amaç ve hukuki sebeple işlediğini ve haklarınızı açıklar.
 
 ## 1. Cihazınızda kalan veriler
 İlerlemeniz, ayarlarınız ve Apple'ın performans/tanılama raporlarının kopyaları (en fazla 14 gün) cihazınızda tutulur. Oyunda hesap ve bize ait sunucu yoktur. Oyunu silmek bu verileri kaldırır.
